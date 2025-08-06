@@ -12,7 +12,9 @@ public class Test2 {
 		WebDriverManager.chromedriver().setup();
 		WebDriver driver= new ChromeDriver();
 		driver.get("https://www.cricbuzz.com/");
-		System.out.println(driver.getTitle());
+		System.out.println("Title"+driver.getTitle());
+		System.out.println("URL"+driver.getCurrentUrl());
+
 		driver.close();
 	}
 
